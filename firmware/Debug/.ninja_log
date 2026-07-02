@@ -1,0 +1,12 @@
+# ninja log v5
+0	264	8046067002727435	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Obj/main.o	7877416919c969f9
+1	89	8046068190190781	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Obj/main.o	7877416919c969f9
+90	151	8046068190863618	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Exe/Meter_Firmware.out	77b512fb2c465373
+1	254	8046108504366557	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Obj/main.o	7877416919c969f9
+255	297	8046108505132660	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Exe/Meter_Firmware.out	77b512fb2c465373
+2	79	8046111121831199	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Obj/main.o	7877416919c969f9
+81	121	8046111122289599	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Exe/Meter_Firmware.out	77b512fb2c465373
+123	137	8046111122482377	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Exe/Meter_Firmware.hex	99f02a6a4de3acd
+3	174	8046221118855737	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Obj/main.o	7877416919c969f9
+176	584	8046221122844665	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Exe/Meter_Firmware.out	77b512fb2c465373
+586	669	8046221124013626	C:/Users/lenovo/Desktop/smart_meter_project/firmware/Debug/Exe/Meter_Firmware.hex	99f02a6a4de3acd

@@ -1,0 +1,7 @@
+node_modules/
+Debug/
+Release/
+*.pbi
+*.out
+*.browse
+*.sim
